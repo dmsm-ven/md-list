@@ -33,5 +33,5 @@
 - Если у новой функции есть несколько разумных вариантов реализации, кратко сравнивать их и предлагать выбор.
 - Не добавлять NuGet-пакеты без реальной необходимости. Перед добавлением NuGet-пакетов проверять актуальную стабильную версию, совместимость и статус поддержки на NuGet.org.
 - Добавлять для Desktop WPF проекта следующие параметры сборки
-<PublishReadyToRun>true</PublishReadyToRun>
-<RuntimeIdentifier>win-x64</RuntimeIdentifier>
+- "<PublishReadyToRun>true</PublishReadyToRun>"
+- "<RuntimeIdentifier>win-x64</RuntimeIdentifier>"
