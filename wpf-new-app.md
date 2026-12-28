@@ -1,7 +1,7 @@
 # Основные моменты для нового WPF Desktop App (C#)
 
 ## 🧱 Стек и архитектура
-- .NET 10.
+- .NET 11.
 - Dependency Injection с самого начала через `Microsoft.Extensions.Hosting.IHost`.
 - SQLite для локальной БД, Dapper для доступа к данным.
 - CommunityToolkit.Mvvm — использовать MVVM по умолчанию.
